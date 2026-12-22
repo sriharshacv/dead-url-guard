@@ -49,7 +49,7 @@ const core = (u) => u.replace(/^https?:\/\/(www\.)?/, "").split(/[?#]/)[0].repla
     a.textContent = r.url;
     const s = document.createElement("div");
     s.className = "score";
-    s.textContent = `${r.visits} visits, edit distance ${r.dist}`;
+    s.textContent = `${r.visits} ${r.visits === 1 ? "visit" : "visits"}, edit distance ${r.dist}`;
     li.append(a, s);
     list.append(li);
   }
