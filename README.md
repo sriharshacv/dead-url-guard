@@ -4,6 +4,8 @@ A Firefox add-on that keeps dead URLs out of your history and address bar autofi
 
 You mistype a URL once, or follow a link that no longer works. Firefox remembers it, and the address bar keeps autofilling it. Dead URL Guard removes it from your history, remembers it as dead, and next time shows you similar URLs from your history instead.
 
+**To use it, mark a URL as dead.** Click the toolbar button, or right-click a page, and choose **Remember dead URL**. From then on the URL stays out of your history and address bar autofill, and you get similar working URLs from your history if you hit it again.
+
 ![Suggestions page](screenshots/suggestions-page.png)
 
 ## What it does
